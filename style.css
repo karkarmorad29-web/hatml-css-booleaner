@@ -1,0 +1,30 @@
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+strong{
+    color: aqua;
+}
+
+h6{
+    text-align: center;
+}
+
+span{
+    background-color: yellow;
+}
+
+#prova{
+    background-color: rgb(16, 132, 220);
+}
+
+.bod{
+    background-color: aqua;
+}
+
+em{
+    color: gray;
+}
+
